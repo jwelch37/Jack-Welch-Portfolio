@@ -92,6 +92,16 @@ The fit between the pins and hole on the base was quite loose and was functional
 
 ### Refinement/Remodel Based on Feedback  
 
+**Feedback**  
+
+<img src="base_prototype.png" width="50%" alt="Description">  
+<img src="base_prototype.png" width="50%" alt="Description">  
+
+
+Based on the feedback and testing I needed to get a better surface finish and improve my clearances, along with making a smaller base. I addressed this feedback by printing in grey resin, and increasing the clearance between the press fit of the pins and also decreasing the clearance between the pin and holes by 0.005in. This was simple to do as I had made these dimensions parametric with the idea that I may need to go back and change them.  
+
+
+
 ### Final Prototype  
 
 ### Final Video  
