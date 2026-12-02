@@ -133,6 +133,12 @@ I put the pieces all into an assembly to make sure I had properly considered the
 
 **Print**  
 
+<img src="FDM_print.png" width="50%" alt="Description">  
+
+I used the seam tool to not allow seams on the insides of the holes to they would not interfere with my fit.  
+<img src="PLA_seams1.png" width="50%" alt="Description">  
+<img src="PLA_seams2.png" width="50%" alt="Description">  
+
 <img src="print_fail.jpg" width="50%" alt="Description">  
 
 My thought with the stand on the back was to make it small and at a small angle from the holder so that it wouldn't protrude and make it more difficult to transport. However, after I printed the piece and attempted to use the stand, it kept falling forward with my phone in it, meaning I did not give it a large enough angle to support the weight. However, I wanted the phone to still be positioned at a little over a 90 degree angle from the base during use, so just increasing the angle enough would make it so the phone screen was point to far up. So I moved the position of the holder up, made it longer and reprinted.  
