@@ -6,6 +6,10 @@ For my design, I am making a cord organizer. Two parts with two holes will snap 
 
 It is recommended for optimal arm design of cantilever snap fits to use a 30% decrease in thickness from root to free end to reduce strain on the arms. This way the cross section relates more proportionally to the varying load. It is also good practice to include fillets at the root of the arms, with a radius of a factor 0.6 to the arm thickness, as can be seen on fig.9 of the Snap-fit joints for Plastics document. Deflection and strain are the main mechanical properties that govern performance, where strain and length are inversely related to the height of the arm to calculate permissible deflection as seen on the design type-cross section table.  
 
+**Resources:**  
+https://instructure.charlotte.edu/courses/272053/pages/week-11-sla-designing-interlocking-parts?module_item_id=7944823  
+https://www.hubs.com/knowledge-base/how-design-parts-sla-3d-printing/  
+
 
 ## Design
 
