@@ -77,7 +77,7 @@ I made the base wide with a large surface area, I thought this would be good for
 <img src="base_prototype.png" width="50%" alt="Description">  
 <img src="base_proto_print.png" width="50%" alt="Description">  
 
-<img src="base_fail.jpg" width="50%" alt="Description">  
+<img src="base_fail.jpeg" width="50%" alt="Description">  
 
 
 
@@ -85,7 +85,7 @@ I made the base wide with a large surface area, I thought this would be good for
 
 The fit between the pins and hole on the base was quite loose and was functional but I would've preferred it to be tighter for control on opening or closing. The biggest issue was the fit between the pins, which was much too tight, and during assembly as I was trying to force the two pieces together one of them chipped. This means I would need to increase the clearance and possibly use grey resin, which is more ductile than clear resin.  
 
-<img src="chipped_pin.jpg" width="50%" alt="Description">  
+<img src="chipped_pin.jpeg" width="50%" alt="Description">  
 
 
 
@@ -139,7 +139,7 @@ I used the seam tool to not allow seams on the insides of the holes to they woul
 <img src="PLA_seams1.png" width="50%" alt="Description">  
 <img src="PLA_seams2.png" width="50%" alt="Description">  
 
-<img src="print_fail.jpg" width="50%" alt="Description">  
+<img src="print_fail.jpeg" width="50%" alt="Description">  
 
 My thought with the stand on the back was to make it small and at a small angle from the holder so that it wouldn't protrude and make it more difficult to transport. However, after I printed the piece and attempted to use the stand, it kept falling forward with my phone in it, meaning I did not give it a large enough angle to support the weight. However, I wanted the phone to still be positioned at a little over a 90 degree angle from the base during use, so just increasing the angle enough would make it so the phone screen was point to far up. So I moved the position of the holder up, made it longer and reprinted.  
 
@@ -150,9 +150,9 @@ My thought with the stand on the back was to make it small and at a small angle 
 
 The final prototype came out quite well. The holder and base slide together very cleanly with a small clearance, and the pins had a good sliding clearance between the base and holder. My phone fit very snug into the holder and did not tip back or forth when positioned. The pins were somewhat difficult to assemble because I could not see inside the holder to view whether the lock and key parts were aligned, however I was able to fit them together. If I were to reprint I would have made a gap in the middle of the hole so it could be visible. 
 
-<img src="pin_out.jpg" width="50%" alt="Description">  
-<img src="pin_in1.jpg" width="50%" alt="Description">  
-<img src="pin_in2.jpg" width="50%" alt="Description">  
+<img src="pin_out.jpeg" width="50%" alt="Description">  
+<img src="pin_in1.jpeg" width="50%" alt="Description">  
+<img src="pin_in2.jpeg" width="50%" alt="Description">  
 
 ### Final Video  
 
