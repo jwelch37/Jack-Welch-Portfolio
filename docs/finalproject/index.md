@@ -45,6 +45,10 @@ I cook a lot of my meals, and I also like to watch youtube on my phone while I c
 
 I felt that the phone stand would be in the goldilocks zone of useful and feasible considering my resources. I want to solve this issue by creating a base piece and holder piece that are connected by a pin. This will allow it to fold into itself and be easily portable. The pin can be made out of SLA resin, this is ideal because I want the pin to have a close fit and SLA has smaller, controllable tolerances that will allow me to form a good fit.  
 
+**Video**  
+https://drive.google.com/file/d/1XxPcvowsY9b2xuslMPUDSFpibi-R9fo1/view?usp=sharing  
+
+
 ### Concept Development  
 
 I made a rough sketch of my intended design.
