@@ -48,7 +48,7 @@ For the print, I printed with Saniyah Wilson on the same bed with grey resin. Th
 <img src="L11printbed.png" width="50%" alt="Description">  
 <img src="L11machine.png" width="50%" alt="Description">  
 <img src="L11layer_thickness.png" width="50%" alt="Description">  
-<img src="L11supports.png" width="50%" alt="Description">  
+<img src="L11supports.png" width="30%" alt="Description">  
 <img src="L11Time_volume.png" width="50%" alt="Description">  
 
 
